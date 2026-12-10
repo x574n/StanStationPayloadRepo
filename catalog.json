@@ -1,6 +1,6 @@
 {
   "catalog_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "payloads": [
     {
       "name": "HyperHEN",
@@ -47,14 +47,14 @@
     {
       "name": "PS5 WebKit Autoloader",
       "description": "PS5 WebKit Autoloader installer ELF payload.",
-      "version": "v0.9.0",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
+      "version": "v0.9.1-pre-8736bec",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "filename": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
       "size": 1819904,
-      "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "sha256": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "enabled": true,
       "source_repo": "itsPLK/ps5-webkit-autoloader",
-      "asset_name": "webkit-autoloader-installer_v0.9.0.elf",
+      "asset_name": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
       "elf_only": true,
       "firmware_compatibility": "Unverified for PS5 firmware 13.60; retained from earlier catalog requests."
     },
